@@ -1,0 +1,50 @@
+# Node.js and package manager caches
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite, build and test artifacts
+dist/
+dist-ssr/
+build/
+.vite/
+.cache/
+coverage/
+*.tsbuildinfo
+*.log
+playwright-report/
+test-results/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local deployment and database tooling
+.wrangler/
+supabase/.temp/
+supabase/.branches/
+
+# Editors, operating systems and local agent tooling
+.idea/
+.vscode/
+.agents/
+.codex/
+.aws/
+.DS_Store
+Thumbs.db
+Desktop.ini
