@@ -12,7 +12,7 @@
 | Hosting and collaboration | Cloudflare Pages and GitHub |
 | Cost and runtime | Target zero recurring operating costs, no runtime ChatGPT subscription dependency |
 | Delivery | Target production release within 30 days, with security and maintainability prioritized |
-| Foundation | US-00.01 covers documentation and ignore rules, pending product owner review |
+| Foundation | US-00.01 covers documentation and ignore rules, approved by the product owner on 2027-01-02 |
 
 ## Open decisions
 

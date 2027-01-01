@@ -14,7 +14,7 @@ React, TypeScript, Vite, Tailwind CSS, Zustand, Supabase Auth, PostgreSQL, Supab
 
 ## Current status
 
-Phase 00 — Repository Foundation. US-00.01 is implemented and pending product owner review. Application setup and feature implementation are planned for later stories. Development commands and environment setup are TBD.
+Phase 00 — Repository Foundation. US-00.01 is completed and approved by the product owner. Application setup and feature implementation are planned for later stories. Development commands and environment setup are TBD.
 
 ## Documentation
 
